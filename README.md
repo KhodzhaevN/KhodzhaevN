@@ -26,6 +26,7 @@
 
 | Проект | Артефакты | Что показывает |
 |---|---|---|
+| **[Wordcatch](https://github.com/KhodzhaevN/wordcatch)** — перевод слов с экрана | [Требования](https://github.com/KhodzhaevN/wordcatch/blob/HEAD/docs/02-requirements.md) (user stories, Gherkin, FR/NFR), [use cases](https://github.com/KhodzhaevN/wordcatch/blob/HEAD/docs/03-use-cases.md), sequence/state, ER, [OpenAPI](https://github.com/KhodzhaevN/wordcatch/blob/HEAD/docs/api/translation-gateway.openapi.yaml), [ADR](https://github.com/KhodzhaevN/wordcatch/blob/HEAD/docs/07-architecture.md), матрица трассировки | Полный цикл аналитики от проблемы пользователя до работающего приложения на Python с CI |
 | [Модель данных соцсети](./sql-bookstore/social_network_db_schema.sql) | ER-диаграмма, схема БД, запросы | Связи «многие ко многим», статусная модель заявок, целостность через FK |
 | [HR-аналитика](./sql-bookstore/hr_analytics_queries.sql) | Аналитические SQL-запросы | Агрегации, CTE, ROLLUP — ответы на вопросы бизнеса из данных |
 | [Модель учебного заведения](./sql-bookstore/higher_education_schema.sql) | Схема БД | Наследование сущностей, предметная модель |
