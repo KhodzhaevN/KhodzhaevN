@@ -11,7 +11,7 @@
   <rect width="1200" height="300" fill="url(#bg)"/>
   <rect x="640" width="560" height="300" fill="url(#grid)"/>
   <rect x="72" y="78" width="6" height="144" fill="#38BDF8"/>
-  <text x="104" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#F8FAFC">Наиль Ходжаев</text>
+  <text x="104" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#F8FAFC">Nail Khodzhaev</text>
   <text x="104" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="400" fill="#38BDF8">Системный аналитик</text>
   <text x="104" y="218" font-family="Consolas, Menlo, monospace" font-size="19" fill="#94A3B8">Требования · Интеграции · Данные · Python</text>
   <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#64748B">
